@@ -9,3 +9,5 @@
 [Send-text-options](https://github.com/Hydrocallis/Intellisense_for_Blender_Text_Editor/wiki/Send-text-options)
 
 [Send-console](https://github.com/Hydrocallis/Intellisense_for_Blender_Text_Editor/wiki/Send-console)
+
+[Autocomplete-listings(PANEL)](https://github.com/Hydrocallis/Intellisense_for_Blender_Text_Editor/wiki/Autocomplete-listings(PANEL))
