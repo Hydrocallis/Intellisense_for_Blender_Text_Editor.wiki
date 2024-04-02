@@ -2,6 +2,7 @@ Welcome to the Intellisense_for_Blender_Text_Editor wiki!
 
 # What's Intellisense_for_Blender_Text_Editor?
 ![image](https://github.com/Hydrocallis/Intellisense_for_Blender_Text_Editor/assets/15357097/a9bfcde8-b548-4be7-a06c-9c0a2303d69e)
+
 By Mackraken, Jose Conseco and Tintwotin
 This add-on allows for an autocomplete function within the Blender Text Editor created and edited by
 
